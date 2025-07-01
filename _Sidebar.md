@@ -1,5 +1,5 @@
 ### [Inicio](Home)
 
-### Body
+### [Contacto](Contact)
 
-### Footer
+### [Instalaciones](Instalaciones)
