@@ -2,4 +2,4 @@
 
 Hola mundo
 
-### Para mayor informacion ir a la pagina de 
+#Para mayor información ir a la página de [Contacto](Contact)
